@@ -1,0 +1,34 @@
+=== TOURNAMENT SUMMARY REPORT ===
+Generated on: 2026-01-12 15:05:24
+
+Total Teams        : 11
+Total Participants : 33
+Total Matches      : 56
+Results Recorded   : 36
+
+Best Player in Tournament
+------------------------
+Name      : Alisson Becker
+Team      : Liverpool
+MVP Count : 6
+
+Most Used Venue
+---------------
+Venue   : Pdot Stadium
+Matches : 10
+
+Teams Participating & Average Score per Match
+-------------------------------------------
+- Arsenal | Avg Score per Match: 2.30
+- Aston Villa | Avg Score per Match: 1.25
+- Chelsea | Avg Score per Match: 2.60
+- Everton | Avg Score per Match: 1.25
+- Leicester City | Avg Score per Match: 0.50
+- Liverpool | Avg Score per Match: 2.10
+- Manchester City | Avg Score per Match: 1.40
+- Manchester United | Avg Score per Match: 2.30
+- Pdot FC | Avg Score per Match: 2.00
+- Tottenham Hotspur | Avg Score per Match: 2.00
+- West Ham United | Avg Score per Match: 0.50
+
+=== END OF REPORT ===

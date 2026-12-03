@@ -1,0 +1,26 @@
+=== TOURNAMENT SUMMARY REPORT ===
+Generated on: 2026-01-08 22:40:46
+
+Total Teams        : 3
+Total Participants : 9
+Total Matches      : 3
+Results Recorded   : 3
+
+Best Player (MVP)
+-----------------
+Name      : Mohamed Salah
+Team      : Liverpool
+MVP Count : 1
+
+Most Used Venue
+---------------
+Venue   : Anfield Stadium
+Matches : 1
+
+Teams Participating
+-------------------
+- Arsenal
+- Liverpool
+- Manchester United
+
+=== END OF REPORT ===
